@@ -1,0 +1,10 @@
+{
+  "name": "@decibelsystems/tools-plugin",
+  "version": "1.0.0",
+  "description": "Claude Code plugin that auto-configures the Decibel MCP server",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/decibelsystems/tools-plugin.git"
+  }
+}

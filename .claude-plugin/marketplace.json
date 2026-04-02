@@ -1,0 +1,16 @@
+{
+  "name": "decibelsystems-tools",
+  "description": "Decibel tools plugin — auto-wires the MCP server",
+  "owner": {
+    "name": "Decibel Systems",
+    "url": "https://github.com/decibelsystems"
+  },
+  "plugins": [
+    {
+      "name": "tools",
+      "description": "Auto-configures the Decibel MCP server — 26 facade tools across 20 domains",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "tools",
+  "description": "Auto-configures the Decibel MCP server — 26 facade tools across 20 domains",
+  "version": "1.0.0",
+  "author": {
+    "name": "Decibel Systems",
+    "url": "https://github.com/decibelsystems"
+  },
+  "homepage": "https://github.com/decibelsystems/tools-plugin",
+  "repository": "https://github.com/decibelsystems/tools-plugin",
+  "license": "MIT",
+  "keywords": ["decibel", "mcp", "tools", "sentinel", "architect", "oracle", "designer"]
+}
